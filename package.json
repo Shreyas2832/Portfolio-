@@ -1,0 +1,18 @@
+{
+  "name": "software-engineer-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal Software Engineer Portfolio with private Enter Information Admin CMS",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "node scripts/dev.js",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "test": "npm --prefix server run test",
+    "hash-password": "npm --prefix server run hash-password"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
